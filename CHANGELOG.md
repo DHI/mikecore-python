@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [1.0.0] - Unreleased
+## [1.0.0] - 2026-12-07
 
 mikecore follows semantic versioning and has been used in production for a
 while, so this release is 1.0.0 rather than 0.3.0. It follows the 0.3.0rc1
