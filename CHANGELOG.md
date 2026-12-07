@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-07
+
+mikecore follows semantic versioning and has been used in production for a
+while, so this release is 1.0.0 rather than 0.3.0. It follows the 0.3.0rc1
+release candidate.
+
 ### Added
 
 - `DfsuFile.SubMeshType` tells whether a dfsu file from MIKE 2027 has a
@@ -273,7 +279,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   to EUM (`eum`) and map projections (`Projections`). It bundles the MIKE
   Core Release 2021 native libraries for 64-bit Python on Windows and Linux.
 
-[Unreleased]: https://github.com/DHI/mikecore-python/compare/v0.2.2...HEAD
+[Unreleased]: https://github.com/DHI/mikecore-python/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/DHI/mikecore-python/compare/v0.2.2...v1.0.0
 [0.2.2]: https://github.com/DHI/mikecore-python/compare/bbac3753d40a42c9840edea6ddcadd8512aeb883...v0.2.2
 [0.2.1]: https://github.com/DHI/mikecore-python/compare/04c36b1ee3dc6c81905d75ff8c39d7b8a8411bd7...bbac3753d40a42c9840edea6ddcadd8512aeb883
 [0.2.0]: https://github.com/DHI/mikecore-python/compare/a5e1b129315950c63b1efd91465f5e71ea97e091...04c36b1ee3dc6c81905d75ff8c39d7b8a8411bd7
