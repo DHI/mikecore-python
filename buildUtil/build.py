@@ -183,7 +183,7 @@ def setup():
         download_nuget_package(name, version, output_dir="packages", feed=feed)
     copy_native_libs_to_bin("packages", "mikecore/bin")
 
-    # The 2026 GOLD DLLs on the mirror are unsigned; re-enable when switching back to nuget.org.
+    # The 2027 DLLs on nuget.org (25.0.3) are unsigned; re-enable when DHI signs them.
     # check_signed("mikecore/bin/windows")
     if platform.system().lower() == "linux":
         isolate_linux_libs("mikecore/bin/linux")

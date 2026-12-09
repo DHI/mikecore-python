@@ -49,9 +49,9 @@ _dll_dir = (
     else contextlib.nullcontext()
 )
 with _dll_dir:
-    if installation_bin and platform.system() == "Linux":
-        # Some MIKE installations' libeum uses fnGetLanguage from libufs
-        # without linking to it.
+    if platform.system() == "Linux":
+        # libeum from MIKE 2027, bundled or installed, uses fnGetLanguage
+        # from libufs without linking to it.
         ctypes.CDLL(os.path.join(mikebin, DfsDLL.libfilename))
     eumDLL.Init()
     MzCartDLL.Init(mikebin)

@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **Possibly breaking:** the bundled native libraries are the MIKE 2027
+  versions: DHI.DFS, DHI.PFS, DHI.EUM, DHI.DHIfl, DHI.Projections and
+  DHI.MikeCore.Linux.ubuntu22 25.0.3 (previously 24.1.2 and 24.0.2). They're
+  downloaded from nuget.org rather than the GitHub mirror. The bundled
+  Windows DLLs are still unsigned, which policies such as WDAC or AppLocker
+  may block.
+
 ## [1.0.0] - 2026-12-07
 
 mikecore follows semantic versioning and has been used in production for a
